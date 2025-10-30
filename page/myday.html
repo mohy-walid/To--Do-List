@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="../css/all.min.css" />
+  <link rel="stylesheet" href="../css/main.css" />
+  <title>My Day</title>
+</head>
+
+<body>
+<main class="container">
+  <!-- Sidebar -->
+  <div class="side-par">
+    <h1>MyDay Web</h1>
+    <hr />
+    <ul>
+      <li>
+        <i class="fa-regular fa-house"></i>
+        <a href="myday.html">My Day</a>
+      </li>
+      <li>
+        <i class="fa-regular fa-star"></i>
+        <a href="important.html">Important</a>
+      </li>
+      <li>
+        <i class="fa-regular fa-calendar"></i>
+        <a href="planned.html">Planned</a>
+      </li>
+      <li>
+        <i class="fa-regular fa-square-check"></i>
+        <a href="../index.html">All Tasks</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Main content -->
+  <div class="main-task">
+    <div class="all-tasks">
+      <div class="icon">
+        <div class="background-icon">
+          <img src="../image/sun.svg" width="40" height="40" alt="sun">
+        </div>
+        <div class="task">
+          <h2>My Day</h2>
+          <p><span class="weekday"></span>, <span class="today-date"></span></p>
+
+        </div>
+      </div>
+
+      <div class="add-task" id="add-task">
+        <i class="fa-regular fa-plus"></i>
+        <p>Add Task</p>
+      </div>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-list progress-list-bar">
+      <div class="progress-list-header">
+        <h1 id="h1">Today's Progress</h1>
+        <p class="progress-text">0 of 0 completed</p>
+      </div>
+
+      <div class="progress-bar">
+        <progress id="todayProgress" max="100" value="0"></progress>
+      </div>
+    </div>
+
+    <!-- Tasks list for today -->
+    <div class="tasks-container"></div>
+  </div>
+</main>
+
+<script src="../js/myday.js"></script>
+</body>
+</html>

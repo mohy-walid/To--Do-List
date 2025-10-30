@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/all.min.css" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <title>Planned</title>
+</head>
+
+<body>
+<main class="container">
+    <!-- Sidebar -->
+    <div class="side-par">
+        <h1>MyDay Web</h1>
+        <hr />
+        <ul>
+            <li>
+                <i class="fa-regular fa-house"></i>
+                <a href="../page/myday.html">My Day</a>
+            </li>
+            <li>
+                <i class="fa-regular fa-star"></i>
+                <a href="../page/important.html">Important</a>
+            </li>
+            <li class="active">
+                <i class="fa-regular fa-calendar"></i>
+                <a href="../page/planned.html">Planned</a>
+            </li>
+            <li>
+                <i class="fa-regular fa-square-check"></i>
+                <a href="../index.html">All Tasks</a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Main Section -->
+    <div class="main-task">
+        <!-- Header Section -->
+        <div class="all-tasks">
+            <div class="icon">
+                <div class="back-icon">
+                    <i class="fa-regular fa-calendar"></i>
+                </div>
+                <div class="task">
+                    <h2>Planned</h2>
+                    <p>
+                        <span class="total">0 total</span> • 
+                        <span class="completed">0 completed</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="add-task" id="add-task">
+                <i class="fa-regular fa-plus"></i>
+                <p>Add Task</p>
+            </div>
+        </div>
+
+        <!-- Tasks will be injected dynamically here -->
+    </div>
+</main>
+
+<script src="../js/planned.js"></script>
+</body>
+</html>

@@ -1,0 +1,413 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9fafc;
+}
+
+/* Container */
+.container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+}
+
+/* ---------------- Sidebar ---------------- */
+.side-par {
+  width: 250px;
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+.side-par h1 {
+  text-align: center;
+  color:black;
+}
+
+.side-par hr {
+  margin: 10px 0 20px;
+}
+
+.side-par ul {
+  list-style: none;
+  padding: 0;
+}
+
+.side-par ul li {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.side-par ul li i {
+  margin-right: 10px;
+  color:black;
+  font-size: 18px;
+}
+
+.side-par ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.side-par ul li:hover {
+  background-color: #0d74ce;
+}
+
+.side-par ul li:hover a,
+.side-par ul li:hover i {
+  color: white;
+}
+
+/* ---------------- All Tasks Section ---------------- */
+.main-task{
+  width: 75%;
+}
+.all-tasks {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.bac-icon {
+  background: linear-gradient(#0d74ce, #113264);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.bac-icon i {
+  font-size: 22px;
+}
+
+.task h2 {
+  margin: 0;
+  font-size: 22px;
+}
+
+.task p {
+  margin: 5px 0 0;
+  color: #777;
+  font-size: 14px;
+}
+
+/* ---------------- Add Task Button ---------------- */
+.add-task {
+  display: flex;
+  align-items: center;
+  background-color: #28a745;
+  color: white;
+  padding: 0px 20px;
+  border-radius: 5px;
+  border: 2px solid  #28a745;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-task:hover {
+  background-color: #218838;
+  transform: scale(1.03);
+}
+.add-task i {
+  margin-right: 8px;
+}
+/*---------------task-filters---------*/
+.task-filters {
+  margin: 20px 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.tasks-list{
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 10px;
+  border:3px solid #ddd;
+  border-radius: 10px;
+  margin: 0 20px;
+  box-shadow:(0 2px 5px rgba(0,0,0,0.1));
+  margin: 15px 20px;
+}
+/* ⭐ النجمة لما تكون فعّالة (مهمة مهمة) */
+.star-icon {
+  color: #bbb;
+  cursor: pointer;
+  position: relative;
+  top: 30px;
+}
+
+
+.star-icon.active {
+  color: #FFD700; /* أصفر ذهبي */
+}
+
+/* 🖱️ الفلاتر (All / Work / Personal) */
+.task-filters span {
+  cursor: pointer;
+  padding: 6px 15px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  color: #333;
+}
+
+.task-filters span:hover {
+  background-color: #0d74ce;
+  color: white;
+}
+
+.task-filters span.active {
+  background-color: #0d74ce;
+  color: white;
+  border: 1px solid #0d74ce;
+}
+
+.chec-main{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.calender-icon{
+  position: relative;
+  bottom: 10px;
+}
+
+/* ---------------- Planned Section ---------------- */
+.back-icon {
+  background: linear-gradient(#0588F0, #0D74CE);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+#h1 {
+  font-size: 20px;
+  margin: 0 20px;
+  padding: 10px 0;
+}
+
+.red{
+  color: #DC2626;
+}
+
+.blue{
+  color: #0090FF;
+}
+
+/* ---------------- Important Section ---------------- */
+
+.backg-icon {
+  background: linear-gradient(#FFB900, #FE9A00);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.back-icon i {
+  font-size: 22px;
+}
+
+.progress-list {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 10px;
+  border:2px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  margin: 15px 20px;
+}
+
+.progress-list-bar{
+  flex-direction: column;
+}
+
+.progress-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ---------------- My Day Section ---------------- */
+
+.background-icon {
+  background: linear-gradient(#5EB1EF, #0090FF);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+
+.progress-bar {
+  width: 100%;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  overflow: hidden;
+  height: 10px;
+  margin-top: 10px;
+}
+
+progress {
+  width: 30%;
+  height: 20px;
+  appearance: none;
+}
+
+/*-------------------------------------*/
+
+@media (min-width: 769px) {
+  .container {
+    display: flex;
+    flex-direction: row;
+    height: 100vh;
+  }
+
+  .side-par {
+    width: 250px;
+    height: 100%;
+    border-right: 1px solid #ddd;
+  }
+
+  .main-task {
+    width: calc(100% - 250px);
+  }
+}
+
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    height: auto;
+  }
+
+ 
+  .side-par {
+    width: 100%;
+    height: auto;
+    background-color: #f4f4f4;
+    border-right: none;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+  }
+
+  .side-par h1 {
+    display: none; 
+  }
+
+  .side-par ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 0;
+  }
+
+  .side-par ul li {
+    padding: 10px 0;
+    flex-direction: column;
+    background: none;
+    border-radius: 0;
+  }
+
+  .side-par ul li i {
+    font-size: 18px;
+    margin-right: 0;
+    color: #0d74ce;
+  }
+
+  .side-par ul li a {
+    font-size: 12px;
+    color: #333;
+  }
+
+  .side-par ul li:hover {
+    background-color: transparent;
+  }
+
+  .side-par ul li:hover i,
+  .side-par ul li:hover a {
+    color: #0d74ce;
+  }
+
+ 
+.star-icon {
+  position: absolute;
+  top: 35px;
+  right: 30px;
+  font-size: 18px;
+}
+
+.tasks-list {
+  position: relative;
+  padding: 10px;
+}
+
+
+  .main-task {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .all-tasks {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .add-task {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .tasks-list {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 10px 0;
+  }
+
+  #h1 {
+    font-size: 18px;
+  }
+}
+
+
+
